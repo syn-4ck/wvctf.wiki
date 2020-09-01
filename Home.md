@@ -4,4 +4,4 @@
 
 WVCTF is a free and open-source project whose goal is help to web developers and beginners in web security to train and learn about webapps vulnerabilities.
 
-![Logo](https://github.com/repoJFM/wvctf/blob/master/src/main/java/com/julianfm/wvctf/frontend/src/img/logo.png)
+<p align="center"><img src="https://github.com/repoJFM/wvctf/blob/master/src/main/java/com/julianfm/wvctf/frontend/src/img/logo.png" width="300" /></p>
