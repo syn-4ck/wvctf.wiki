@@ -1,7 +1,7 @@
 WVCTF is continuously analyzed by:
 
 * SCA: Snyk 
-* SAST: SonarCloud & Gitleaks
+* SAST: CodeQL, SonarCloud & Gitleaks
 * DAST: ZAP
 
 ![Gitleaks secrets scan](https://github.com/repoJFM/wvctf/workflows/Gitleaks%20secrets%20scan/badge.svg)
